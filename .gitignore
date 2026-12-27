@@ -2,23 +2,33 @@
 *.o
 *.a
 *.so
-
-# Folders
-_obj
-_test
-
-# Architecture specific extensions/prefixes
-*.[568vq]
-[568vq].out
-
-*.cgo1.go
-*.cgo2.c
-_cgo_defun.c
-_cgo_gotypes.go
-_cgo_export.*
-
-_testmain.go
-
 *.exe
 *.test
 *.prof
+
+# Zig
+zig/zig-out/
+zig/.zig-cache/
+.zig-cache/
+zig-out/
+
+# Gleam / Erlang
+gleam/build/
+gleam/efp
+*.beam
+erl_crash.dump
+
+# SQLite temporary files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+.DS_Store
