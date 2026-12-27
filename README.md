@@ -1,5 +1,7 @@
 # exercise-for-programmer
 
+[![CI](https://github.com/SandboxPlayground/exercise-for-programmer/actions/workflows/ci.yml/badge.svg)](https://github.com/SandboxPlayground/exercise-for-programmer/actions/workflows/ci.yml)
+
 Inspired by Pragmatic Bookshelf's [*Exercises for Programmers*](https://pragprog.com/titles/bhwb/exercises-for-programmers/) — five classic programming themes implemented side-by-side in **three contrasting, unfamiliar/noteworthy languages** under one strict rule from 2016:
 
 > *Do not use any language you already master — pick something new and noteworthy to try, or even use SQL to implement it.*
