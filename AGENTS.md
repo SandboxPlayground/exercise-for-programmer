@@ -69,7 +69,8 @@ Repository handbook for maintaining and extending `exercise-for-programmer`.
 ## Verification Commands
 
 ```sh
-make verify       # Full check: Zig unit tests + Gleam unit tests + 5x3 contract matrix
+make verify       # Full check: fmt-check + Zig unit tests + Gleam unit tests + 5x3 contract matrix
+make fmt-check    # Formatting & shell syntax check (`zig fmt`, `gleam format`, `sh -n`)
 make test-zig     # Native Zig unit tests (`zig build test`)
 make test-gleam   # Native Gleam unit tests (`gleam test`)
 make test-sql     # Black-box contract suite for Pure SQL only
