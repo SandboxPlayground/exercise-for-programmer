@@ -1,0 +1,12 @@
+.{
+    .name = .efp,
+    .version = "1.0.0",
+    .fingerprint = 0xd2ff6dc47a855289,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
